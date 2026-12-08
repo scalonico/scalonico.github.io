@@ -565,6 +565,11 @@ section:first-of-type > .sec,
   font-weight: 600;
 }
 
+.abs code {
+  font-family: var(--mono);
+  font-size: 0.95em;
+}
+
 .more > summary {
   padding: 0.9rem 0;
   color: var(--accent);
