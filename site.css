@@ -507,7 +507,8 @@ section:first-of-type > .sec,
 }
 
 /* Publications page: journal on its own line under the authors, as in the CV. */
-.pubs .venue {
+.pubs .venue,
+.pubs .honors {
   display: block;
   margin-top: 0.1rem;
 }
