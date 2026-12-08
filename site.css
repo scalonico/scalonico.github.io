@@ -524,7 +524,37 @@ section:first-of-type > .sec,
   border-top: 1px solid var(--rule);
 }
 
-.more summary {
+.abs {
+  grid-column: 1 / -1;
+}
+
+.abs summary {
+  width: fit-content;
+  color: var(--muted);
+  font-size: var(--small);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.abs summary:hover,
+.abs[open] summary {
+  color: var(--accent);
+}
+
+.abs p {
+  max-width: 46rem;
+  margin: 0.45rem 0 0.3rem;
+  font-size: 0.925rem;
+  line-height: 1.55;
+}
+
+.abs b {
+  font-weight: 600;
+}
+
+.more > summary {
   padding: 0.9rem 0;
   color: var(--accent);
   font-size: var(--small);
@@ -534,7 +564,7 @@ section:first-of-type > .sec,
   cursor: pointer;
 }
 
-.more[open] summary {
+.more[open] > summary {
   border-bottom: 1px solid var(--rule);
 }
 
