@@ -665,6 +665,31 @@ section:first-of-type > .sec,
   color: var(--muted);
 }
 
+/* Install command per language, in a full-width row under the package. */
+.pkg-install {
+  display: grid;
+  grid-template-columns: 3.4rem minmax(0, 1fr);
+  gap: 0.1rem 0.75rem;
+  grid-column: 1 / -1;
+  margin: 0.1rem 0 0;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.pkg-install dt {
+  color: var(--muted);
+}
+
+.pkg-install dd {
+  margin: 0;
+}
+
+.pkg-install code {
+  font-family: var(--mono);
+  font-size: 0.95em;
+  overflow-wrap: anywhere;
+}
+
 /* Teaching */
 
 .two-grid {
