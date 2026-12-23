@@ -1,0 +1,10 @@
+@article{kezios2024matching,
+  author = {Kezios, Katrina L. and Zimmerman, Scott C. and Buto, Peter T. and Rudolph, Kara E. and Calonico, Sebastian and Zeki Al Hazzouri, Adina and Glymour, M. Maria},
+  title = {Overcoming data gaps in life course epidemiology by matching across cohorts},
+  journal = {Epidemiology},
+  year = {2024},
+  volume = {35},
+  number = {5},
+  pages = {610--617},
+  doi = {10.1097/EDE.0000000000001761}
+}

@@ -1,0 +1,10 @@
+@article{hirth2015persistence,
+  author = {Hirth, Richard A. and Gibson, Teresa B. and Levy, Helen G. and Smith, Jeffrey A. and Calonico, Sebastian and Das, Anup},
+  title = {New Evidence on the Persistence of Health Spending},
+  journal = {Medical Care Research and Review},
+  year = {2015},
+  volume = {72},
+  number = {3},
+  pages = {277--297},
+  doi = {10.1177/1077558715572387}
+}

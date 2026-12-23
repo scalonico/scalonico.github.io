@@ -1,0 +1,10 @@
+@article{swift2019discrimination,
+  author = {Swift, Samuel L. and Glymour, M. Maria and Elfassy, Tali and Lewis, Cora and Kiefe, Catarina I. and Sidney, Stephen and Calonico, Sebastian and Feaster, Daniel and Bailey, Zinzi and Zeki Al Hazzouri, Adina},
+  title = {Racial discrimination in medical care settings and opioid pain reliever misuse in a {U.S.} cohort: 1992 to 2015},
+  journal = {PLoS One},
+  year = {2019},
+  volume = {14},
+  number = {12},
+  pages = {e0226490},
+  doi = {10.1371/journal.pone.0226490}
+}

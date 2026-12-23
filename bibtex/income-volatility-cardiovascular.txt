@@ -1,0 +1,10 @@
+@article{elfassy2019income,
+  author = {Elfassy, Tali and Swift, Samuel L. and Glymour, M. Maria and Calonico, Sebastian and Jacobs, David R. and Mayeda, Elizabeth R. and Kershaw, Kiarri N. and Kiefe, Catarina and Zeki Al Hazzouri, Adina},
+  title = {Associations of income volatility with incident cardiovascular disease and all-cause mortality in a {US} cohort},
+  journal = {Circulation},
+  year = {2019},
+  volume = {139},
+  number = {7},
+  pages = {850--859},
+  doi = {10.1161/CIRCULATIONAHA.118.035521}
+}

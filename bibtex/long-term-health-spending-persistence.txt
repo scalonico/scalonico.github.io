@@ -1,0 +1,10 @@
+@article{hirth2016longterm,
+  author = {Hirth, Richard A. and Calonico, Sebastian and Gibson, Teresa B. and Levy, Helen and Smith, Jeffrey and Das, Anup},
+  title = {Long-term Health Spending Persistence among the Privately Insured in the {US}},
+  journal = {Fiscal Studies},
+  year = {2016},
+  volume = {37},
+  number = {3--4},
+  pages = {749--783},
+  doi = {10.1111/j.1475-5890.2016.12120}
+}

@@ -1,0 +1,10 @@
+@article{kezios2023propensity,
+  author = {Kezios, Katrina L. and Zimmerman, Scott C. and Zhang, Adina and Calonico, Sebastian and Jawadekar, Neal and Glymour, M. Maria and Zeki Al Hazzouri, Adina},
+  title = {Propensity Scores in Health Disparities Research: The Example of Cognitive Aging and the {Hispanic} Paradox},
+  journal = {Epidemiology},
+  year = {2023},
+  volume = {34},
+  number = {4},
+  pages = {495--504},
+  doi = {10.1097/EDE.0000000000001620}
+}

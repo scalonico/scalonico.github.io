@@ -1,0 +1,10 @@
+@article{zekialhazzouri2022segregation,
+  author = {Zeki Al Hazzouri, Adina and Jawadekar, Neal and Kezios, Katrina and Caunca, Michelle R. and Elfassy, Tali and Calonico, Sebastian and Kershaw, Kiarri N. and Yaffe, Kristine and Launer, Lenore and Elbejjani, Martine and Grasset, Leslie and Manly, Jennifer and Odden, Michelle C. and Glymour, M. Maria},
+  title = {Racial Residential Segregation in Young Adulthood and Brain Integrity in Middle Age: Can we learn from small samples?},
+  journal = {American Journal of Epidemiology},
+  year = {2022},
+  volume = {191},
+  number = {4},
+  pages = {591--598},
+  doi = {10.1093/aje/kwab297}
+}

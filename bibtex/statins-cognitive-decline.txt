@@ -1,0 +1,10 @@
+@article{zekialhazzouri2022statins,
+  author = {Zeki Al Hazzouri, Adina and Jawadekar, Neal and Grasset, Leslie and Kaiser, Paulina and Kezios, Katrina and Calonico, Sebastian and Glymour, Maria and Hirsch, Calvin and Arnold, Alice M. and Varadhan, Ravi and Odden, Michelle C.},
+  title = {Statins and cognitive decline in the {Cardiovascular Health Study}: A Comparison of different analytical approaches},
+  journal = {Journals of Gerontology: Series A},
+  year = {2022},
+  volume = {77},
+  number = {5},
+  pages = {994--1001},
+  doi = {10.1093/gerona/glab220}
+}

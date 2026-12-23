@@ -1,0 +1,10 @@
+@article{odden2023statins,
+  author = {Odden, Michelle C. and Zhang, Adina and Jawadekar, Neal and Tan, Annabel and Moran, Andrew E. and Glymour, M. Maria and Brayne, Carol and Zeki Al Hazzouri, Adina and Calonico, Sebastian},
+  title = {Regression discontinuity design to evaluate the effect of statins on myocardial infarction in electronic health records},
+  journal = {European Journal of Epidemiology},
+  year = {2023},
+  volume = {38},
+  number = {4},
+  pages = {393--402},
+  doi = {10.1007/s10654-023-00982-w}
+}
