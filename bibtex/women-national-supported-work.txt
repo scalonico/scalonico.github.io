@@ -1,6 +1,6 @@
 @article{calonico2017women,
   author = {Calonico, Sebastian and Smith, Jeffrey A.},
-  title = {The Women of the National Supported Work Demonstration},
+  title = {The Women of the {National Supported Work Demonstration}},
   journal = {Journal of Labor Economics},
   year = {2017},
   volume = {35},

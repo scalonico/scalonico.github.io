@@ -1,6 +1,6 @@
 @article{ao2021multivalued,
   author = {Ao, Wallice and Calonico, Sebastian and Lee, Ying-Ying},
-  title = {Multivalued Treatments and Decomposition Analysis: An Application to the WIA Program},
+  title = {Multivalued Treatments and Decomposition Analysis: An Application to the {WIA} Program},
   journal = {Journal of Business and Economic Statistics},
   year = {2021},
   volume = {39},
