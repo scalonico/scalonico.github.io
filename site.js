@@ -1,9 +1,10 @@
-// Footer year, folded lists for find-in-page and printing, and the home page plot.
+// Footer year, the folded list of papers for find-in-page and printing, and the home page plot.
 
 const yearNode = document.getElementById("year");
 if (yearNode) yearNode.textContent = new Date().getFullYear();
 
-const openFolds = () => document.querySelectorAll("details").forEach((d) => (d.open = true));
+// Opens the folded list of papers only; abstracts stay closed.
+const openFolds = () => document.querySelectorAll("details.more").forEach((d) => (d.open = true));
 document.addEventListener("keydown", (event) => {
   if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === "f") openFolds();
 });
