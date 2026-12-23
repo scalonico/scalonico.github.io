@@ -58,19 +58,27 @@
           <header class="page-head">
             <h1>Software</h1>
           </header>
-          <article class="pkg" id="mht">
+          <article class="pkg" id="mhtest">
             <div class="pkg-name">
-              <h2>mht</h2>
+              <h2>mhtest</h2>
               <p class="pkg-langs">R, Stata, Python</p>
               <p class="badges">
-                <a href="https://drive.google.com/file/d/1bwIQKuLzDbhsAYvLnBgjhWK_a2m8Geb-/view" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Stata-package-7b756d" alt="Stata package" width="94" height="20" loading="lazy" /></a>
+                <a href="https://github.com/scalonico/mhtest/tree/main/r" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/R-package-7b756d" alt="R package" width="72" height="20" loading="lazy" /></a>
+                <a href="https://github.com/scalonico/mhtest/tree/main/python" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Python-package-7b756d" alt="Python package" width="104" height="20" loading="lazy" /></a>
+                <a href="https://github.com/scalonico/mhtest/tree/main/stata" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Stata-package-7b756d" alt="Stata package" width="94" height="20" loading="lazy" /></a>
+                <a href="https://github.com/scalonico/mhtest" target="_blank" rel="noopener"><img src="https://img.shields.io/github/stars/scalonico/mhtest?style=social&amp;cacheSeconds=86400" alt="scalonico/mhtest on GitHub: stars" width="76" height="20" loading="lazy" /></a>
               </p>
             </div>
             <div class="pkg-body">
               <p class="pkg-desc">Multiple-hypothesis testing in empirical research.</p>
               <p class="pkg-with">with <a class="who" href="https://www.sebastiangaliani.com/" target="_blank" rel="noopener">Sebastian Galiani</a> and Raul A. Sosa</p>
-              <p class="pkg-refs"><span class="k">Methods:</span> <a href="https://www.nber.org/papers/w34050" target="_blank" rel="noopener">Beyond Bonferroni: Multiple Testing in Empirical Research</a> <span aria-hidden="true">·</span> <span class="k">Software article:</span> <a href="https://drive.google.com/file/d/10r3VhQ8mBtwfyswYNF2-ULR7TvOTbRC-/view" target="_blank" rel="noopener">mht: Multiple-Hypothesis Testing in Stata</a> <span aria-hidden="true">·</span> <span class="k">Project page:</span> <a href="https://www.sebastiangaliani.com/academic-code/" target="_blank" rel="noopener">sebastiangaliani.com/academic-code</a></p>
+              <p class="pkg-refs"><span class="k">Methods:</span> <a href="https://www.nber.org/papers/w34050" target="_blank" rel="noopener">Beyond Bonferroni: Multiple Testing in Empirical Research</a> <span aria-hidden="true">·</span> <span class="k">Software article:</span> <a href="https://drive.google.com/file/d/10r3VhQ8mBtwfyswYNF2-ULR7TvOTbRC-/view" target="_blank" rel="noopener">mht: Multiple-Hypothesis Testing in Stata</a> <span aria-hidden="true">·</span> <span class="k">Documentation:</span> <a href="https://scalonico.github.io/mhtest/" target="_blank" rel="noopener">scalonico.github.io/mhtest</a></p>
             </div>
+            <dl class="pkg-install">
+              <dt>R</dt><dd><code>remotes::install_github('scalonico/mhtest', subdir = 'r')</code></dd>
+              <dt>Python</dt><dd><code>pip install "git+https://github.com/scalonico/mhtest.git#subdirectory=python"</code></dd>
+              <dt>Stata</dt><dd><code>net install mhtest, from(https://raw.githubusercontent.com/scalonico/mhtest/main/stata) replace</code></dd>
+            </dl>
           </article>
 
           <article class="pkg" id="rdhte">
