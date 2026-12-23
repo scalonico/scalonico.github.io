@@ -768,11 +768,22 @@ section:first-of-type > .sec,
     height: 7rem;
   }
 
-  /* On inner pages only the name stays. */
+  /* On inner pages only the name and the contact links stay. */
   .inner .side-photo,
-  .inner .side-role,
-  .inner .side-links {
+  .inner .side-role {
     display: none;
+  }
+
+  .inner .side-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.1rem 1.25rem;
+    margin-top: 0.5rem;
+    font-size: 0.85rem;
+  }
+
+  .inner .side-links a {
+    padding-block: 0.15rem;
   }
 
   .inner .side-name {
